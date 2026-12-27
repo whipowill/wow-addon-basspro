@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: Will Scarlet's Bass Pro
+## Notes: Where every fish is best caught, for your own fishing skill: in its tooltip and in a small window. /bass
+## Author: Will Scarlet
+## Version: 1.0
+## DefaultState: enabled
+## SavedVariables: BASSPRO_DB
+
+Data.lua
+WillScarlet_BassPro.lua
+Window.lua
