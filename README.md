@@ -1,4 +1,4 @@
-# Will Scarlet's Bass Pro
+# Will Scarlet's Bass Pro for World of Warcraft
 
 An addon for World of Warcraft WOTLK v3.3.5a to add an angler's journal: where every fish is best caught, for your own fishing skill.
 
@@ -37,3 +37,4 @@ Copy the ``WillScarlet_BassPro`` folder into your game ``/Interface/AddOns/`` di
 - [Beast Master](https://github.com/whipowill/wow-addon-beastmaster) - the wild beasts, and which of them you can tame
 - [Pet Collector](https://github.com/whipowill/wow-addon-pet-collector) - companion pets and mounts
 - [Recipe Collector](https://github.com/whipowill/wow-addon-recipe-collector) - every profession recipe
+- [Bookworm](https://github.com/whipowill/wow-addon-bookworm) - every book, and which ones you have read
