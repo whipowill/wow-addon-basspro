@@ -2,6 +2,8 @@
 
 An addon for World of Warcraft WOTLK v3.3.5a to add an angler's journal: where every fish is best caught, for your own fishing skill.
 
+![Every fish with its best chance, and the best zones for Raw Bristle Whisker Catfish](https://i.imgur.com/uEd7dme.jpeg)
+
 ## Features
 
 - **All Fish**: every fish, and every zone and school it comes from, the best places for you first.
@@ -37,8 +39,9 @@ Copy the ``WillScarlet_BassPro`` folder into your game ``/Interface/AddOns/`` di
 
 ## External Links
 
-- [Lore Master](https://github.com/whipowill/wow-addon-loremaster) - every quest, dungeon and raid
-- [Beast Master](https://github.com/whipowill/wow-addon-beastmaster) - the wild beasts, and which of them you can tame
+- [Loremaster](https://github.com/whipowill/wow-addon-loremaster) - every quest, dungeon and raid
+- [Beastmaster](https://github.com/whipowill/wow-addon-beastmaster) - the wild beasts, and which of them you can tame
 - [Pet Collector](https://github.com/whipowill/wow-addon-pet-collector) - companion pets and mounts
 - [Recipe Collector](https://github.com/whipowill/wow-addon-recipe-collector) - every profession recipe
 - [Bookworm](https://github.com/whipowill/wow-addon-bookworm) - every book, and which ones you have read
+- [Keymaster](https://github.com/whipowill/wow-addon-keymaster) - every key, what it opens and how to get it

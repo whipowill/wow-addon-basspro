@@ -1,7 +1,7 @@
 -- The window and the minimap button of Will Scarlet's Bass Pro.   /bass   open / close      /bass minimap   show / hide the minimap button
 local _, ns = ...
 local ROWS, ROWH, ICON = 17, 22, "Interface\\Icons\\Trade_Fishing"
-local GOLD, BORDER = { 1, 0.82, 0 }, { 0.65, 0.55, 0.35 }            -- as in Lore Master
+local GOLD, BORDER = { 1, 0.82, 0 }, { 0.65, 0.55, 0.35 }            -- as in Loremaster
 local WIDE = 344                        -- the column of the details
 local db, f, minimapButton
 local list, chosen, search, hereOnly = {}, nil, "", false
@@ -148,7 +148,7 @@ local function Refresh()
     local skill = ns.Skill()
     f.status:SetText(skill and "Your fishing: |cffffffff" .. skill .. "|r" or "You have not learned fishing")
     f.where:SetText("|cff4dff4d" .. (GetRealZoneText() or "") .. "|r")
-    if hereOnly then f.near:LockHighlight(); f.all:UnlockHighlight() else f.all:LockHighlight(); f.near:UnlockHighlight() end      -- as in Lore Master
+    if hereOnly then f.near:LockHighlight(); f.all:UnlockHighlight() else f.all:LockHighlight(); f.near:UnlockHighlight() end      -- as in Loremaster
     Fill()
     if not chosen and list[1] then chosen = list[1].id end
     DrawList(); DrawDetail()
@@ -306,7 +306,13 @@ local function Build()
     Rule(right, 6, -439, 376)
     f.status = Text(right, "GameFontNormalSmall", 14, -448, 180)
     f.where = right:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"); f.where:SetPoint("TOPRIGHT", -14, -448)
-    f:SetScript("OnShow", function(self) Refresh(); self.again = 2 end)
+    f:SetScript("OnShow", function(self)
+        for _, name in ipairs({ "LMFrame", "BMFrame", "PetCollectorFrame", "RecipeCollectorFrame", "BookwormFrame", "KeymasterFrame", "BassProFrame" }) do     -- only one of these windows at a time
+            local other = _G[name]
+            if other and other ~= self and other:IsShown() then other:Hide() end
+        end
+        Refresh(); self.again = 2
+    end)
     f:SetScript("OnUpdate", function(self)              -- the client only knows how high a text is once it was drawn: the first two frames set the lines again
         if not self.again then return end
         self.again = self.again > 1 and self.again - 1 or nil
